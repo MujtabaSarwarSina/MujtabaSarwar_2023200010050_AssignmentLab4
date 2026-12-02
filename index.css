@@ -7,8 +7,8 @@
 body {
   font-family: Arial, sans-serif;
   line-height: 1.6;
-  background-color: #b6b433;
-  color: #d82121;
+  background-color: #f9f9f9;
+  color: #222;
   padding: 20px;
 }
 
@@ -23,8 +23,8 @@ p {
 }
 
 .card {
-  background-color: #18d331;
-  border: 1px solid #a10f53;
+  background-color: #fff;
+  border: 1px solid #ddd;
   border-radius: 6px;
   padding: 16px;
   margin-top: 16px;
